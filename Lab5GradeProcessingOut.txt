@@ -1,0 +1,7 @@
+Enter the name of the input file (ie input.txt): input.txt
+Input file cannot be found.
+Enter the name of the input file again: input.txt.css
+Enter the name of the output file (ie output.txt): output.txt.css
+Grade processing completed
+You can retrieve the output file at, output.txt.css
+Enter the name of the input file (ie input.txt): 
